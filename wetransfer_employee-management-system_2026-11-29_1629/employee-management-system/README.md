@@ -185,7 +185,7 @@ The frontend is located in:
 
 
 
-- GitHub:https://employee-management-system-production-91745d74.up.railway.app/
+- GitHub:https://employee-management-system-production-2d0ca290.up.railway.app/
 ---
 
 Developed as an academic project to demonstrate Java, Spring Boot, REST API development, MySQL database integration, and frontend web development.
