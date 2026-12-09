@@ -7,22 +7,6 @@ A web-based Employee Management System developed using Spring Boot, MySQL, HTML,
 
 The Employee Management System helps an organization maintain employee details digitally. Users can add new employees, view employee records, update information, delete records, and generate reports.
 
-## Screenshots
-
-### Employee Dashboard
-![Employee Dashboard](screenshots/dashboard.png)
-
-### Employee List
-![Employee List](screenshots/employee-list.png)
-
-### Add Employee
-![Add Employee](screenshots/add-employee.png)
-
-### Employee Reports
-![Employee Reports](screenshots/reports.png)
-
-### MySQL Database
-![MySQL Database](screenshots/database.png)
 
 ## Technologies Used
 
@@ -187,7 +171,9 @@ The frontend is located in:
 
 - GitHub:https://employee-management-system-production-2d0ca290.up.railway.app/
 ---
-output1:<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/4293d6e6-c74a-49c9-9eb3-331d575f60d6" />
-output2:<img width="1920" height="1080" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/c7b75165-3b54-4b36-9624-68a8fbc338d8" />
+output1:<img width="761" height="702" alt="Screenshot 2026-12-09 153747" src="https://github.com/user-attachments/assets/11302c9f-0719-4f14-8691-7a002efe7d60" />
+output2:<img width="1378" height="865" alt="Screenshot 2026-12-09 153821" src="https://github.com/user-attachments/assets/ec244c1d-1829-481b-af9d-eee9c095366b" />
+output3:<img width="1258" height="376" alt="Screenshot 2026-12-09 153856" src="https://github.com/user-attachments/assets/a1cdd19d-da43-4426-b98d-830d60c28bdb" />
+output4:<img width="1405" height="817" alt="Screenshot 2026-12-09 154204" src="https://github.com/user-attachments/assets/915b01bc-56ad-457a-9365-1d679aefd4b9" />
 
 Developed as an academic project to demonstrate Java, Spring Boot, REST API development, MySQL database integration, and frontend web development.
